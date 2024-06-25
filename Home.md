@@ -1,8 +1,7 @@
 Welcome to the ShareSage wiki!
 
 
-[ Add DB schema image here ]
-
+![DB Diagram](assets/wiki/images/db_diagram.png)
 
 # Features
 
