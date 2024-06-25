@@ -29,9 +29,9 @@ This page displays the landing page, containing links to sign-in and sign-up.
 This page displays the user dashboard. It displays main components to the web application. 
 > Users should be automatically directed here if they are logged in. 
 
-* `POST /fauxtweets`
+* `POST /SampleRoute`
 
-## `/fauxtweets/:id`
+## `/`
 
 This page displays individual FauxTweets with associated FauxComments and FauxLikes, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the FauxTweet, this page also displays an update and delete button.  Logged in users can FauxLike the FauxTweet and FauxComments on this page, and can post FauxComments.  The logged in owners of those FauxComments can update or delete them.
 
