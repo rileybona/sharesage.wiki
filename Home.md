@@ -1,14 +1,14 @@
-Welcome to the sharesage wiki!
+Welcome to the ShareSage wiki!
 
 
 [ Add DB schema image here ]
 
 
-# MVP List
+# Features
 
 Sageshare, a Splitwise clone (allegedly), offers users a platform to split their bills with efficiency, grace, class, and, of course, immense wisdom. 
 
-## 1. New account creation, log in, log out, and guest/demo login
+## 1. Accounts
 
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
