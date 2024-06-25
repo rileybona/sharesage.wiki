@@ -1,6 +1,6 @@
 Welcome to the ShareSage wiki!
 
-![DB_Schema](https://github.com/rileybona/repository/blob/main/assets/wiki/images/db_diagram.png)
+![DB_Schema](https://github.com/rileybona/sharesage/blob/main/assets/wiki/images/db_diagram.png)
 
 # Features
 
