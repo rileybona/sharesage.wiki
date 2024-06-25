@@ -20,15 +20,14 @@ This page displays a signup form.
 
 ## `/`
 
-This page displays the ten most recent FauxTweets and their FauxLikes, as well as a navigation bar with login/signup or logout buttons.  Each FauxTweet has an update and delete button _if it belongs to the currently logged in user_.  Logged in users can FauxLike the FauxTweets on this page.
+This page displays the landing page, containing links to sign-in and sign-up. 
 
 * `GET /`
-* `POST /fauxtweets/:id/fauxlikes`
-* `DELETE /fauxtweets/:id/fauxlikes`
 
-## `/fauxtweets`
+## `/dashboard`
 
-This page displays a form with which a logged in user can craft a new FauxTweet, as well as a navigation bar with login/signup or logout buttons.
+This page displays the user dashboard. It displays main components to the web application. 
+> Users should be automatically directed here if they are logged in. 
 
 * `POST /fauxtweets`
 
