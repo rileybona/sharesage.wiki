@@ -48,6 +48,8 @@ This page shows all activities related to the user, including expense updates, p
 This page displays components related to expenses. Users can create and manage expenses on this page.  
 
 * `GET /expenses`
+* `GET /expenses/:expenseId`
+* `POST /expenses/:expenseId`
 ---
 ## Account Management
 
