@@ -11,6 +11,8 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ### `/expenses`
 
+These route endpoints handle operations related to expenses (FULL CRUD). It also handles other operations that are related to specific expense ids, such as adding, updating, payees and comments. 
+
 > **_AUTH REQUIRED:_** : user must be logged in and associated to an expense 
 
 > **_PROPER AUTH REQUIRED:_** : user must be logged in and is the owner of the current expense
@@ -32,7 +34,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ### `/comments`
 
-This route handles oprations related to comments, such as updating, deleting, managing comments related to any expense. 
+These route endpoints handle oprations related to comments, such as updating, deleting, managing comments related to any expense. 
 
 > **_AUTH REQUIRED:_** : user must be logged in and associated to an expense
 
@@ -41,3 +43,10 @@ This route handles oprations related to comments, such as updating, deleting, ma
 * `DELETE /comments/:commentId` (delete an existing comment) [PROPER AUTH REQUIRED]
 
 ---
+## Payments
+
+### `/payments`
+
+
+
+
