@@ -2,17 +2,33 @@
 
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
-## FauxComments
+---
 
-* A logged in user may delete one of their own FauxComments, removing it from the list of visible FauxComments without causing a refresh/redirect.
+## `/expenses`
 
-  * `DELETE /api/fauxcomments/:id`
+#### AUTH REQUIRED permission: user must be logged in and associated to an expense
+#### PROPER AUTH REQUIRED permission: user must be logged in and is the owner of the current expense
+* `GET /expenses/:expenseId` (get details of an expense) [AUTH REQUIRED]
+* `POST /expenses/:expenseId` (post a new expense) [AUTH REQUIRED]
+* `UPDATE /expenses/:expenseId` (update a new expense) [PROPER AUTH REQUIRED]
+* `DELETE /expenses/:expenseId` (delete an  existing expense) [PROPER AUTH REQUIRED]
+* Payments routes will be added later
+* `GET /expenses/:expenseId/payees` (get all payees associated with an expense) [AUTH REQUIRED]
+* `POST /expenses/:expenseId/payees` (add an user to an existing expense) [PROPER AUTH REQUIRED]
+#### AUTH REQUIRED permission: user must be logged in and associated to an expense
+#### PROPER AUTH REQUIRED permission: user must be logged in and is the owner of queried comment 
+* `GET /expenses/:expenseId/comments` (get all/filtered comments to an existing expense) [AUTH REQUIRED]
+* `POST /expenses/:expenseId/comments` (post a comment to an existing expense) [AUTH REQUIRED]
 
-## FauxLikes
+---
 
-* A logged in user can FauxLike or FauxUnlike a FauxTweet or FauxComment with visible confirmation without causing a refresh/redirect.
-  
-  * `POST /api/fauxtweets/:id/likes`
-  * `POST /api/fauxcomments/:id/likes`
-  * `DELETE /api/fauxtweets/:id/likes`
-  * `DELETE /api/fauxcomments/:id/likes`
+## `/comments`
+
+This route handles oprations related to comments, such as updating, deleting, managing comments related to any expense. 
+
+#### AUTH REQUIRED permission: user must be logged in and associated to an expense
+#### PROPER AUTH REQUIRED permission: user must be logged in and is the owner of queried comment 
+* `UPDATE /comments/:commentId` (update an existing comment) [PROPER AUTH REQUIRED]
+* `DELETE /comments/:commentId` (delete an existing comment) [PROPER AUTH REQUIRED]
+
+---

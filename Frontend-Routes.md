@@ -26,17 +26,18 @@ This page displays the landing page, containing links to sign-in and sign-up.
 
 ## `/dashboard`
 
-This page displays the user dashboard. It displays main components to the web application. 
+This route displays the user dashboard. It displays main components to the web application. 
 > Users should be automatically directed here if they are logged in. 
 
-* `POST /SampleRoute`
+* `GET /dashboard`
 
-## `/`
+## `/expenses`
 
-This page displays individual FauxTweets with associated FauxComments and FauxLikes, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the FauxTweet, this page also displays an update and delete button.  Logged in users can FauxLike the FauxTweet and FauxComments on this page, and can post FauxComments.  The logged in owners of those FauxComments can update or delete them.
+This route displays all functions related to expenses, including creating, viewing, destroying, and updating expenses. (FULL CRUD)
 
-* `GET /fauxtweets/:id`
-* `POST /fauxtweets/:id/fauxlikes`
-* `DELETE /fauxtweets/:id/fauxlikes`
-* `POST /fauxtweets/:id/fauxcomments`
-* `DELETE /fauxtweets/:id/fauxcomments`
+
+## `/comments`
+
+This route handles oprations related to comments, such as updating, deleting, managing comments related to any expense. 
+
+
