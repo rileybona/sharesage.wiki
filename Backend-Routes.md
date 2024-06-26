@@ -7,9 +7,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ---
 
-## Expenses
-
-### `/expenses`
+## Expenses `/expenses`
 
 These route endpoints handle operations related to expenses (FULL CRUD). It also handles other operations that are related to specific expense ids, such as adding, updating, payees and comments. 
 
@@ -30,9 +28,7 @@ These route endpoints handle operations related to expenses (FULL CRUD). It also
 * `POST /expenses/:expenseId/comments` (post a comment to an existing expense) [AUTH REQUIRED]
 
 ---
-## Comments
-
-### `/comments`
+## Comments `/comments`
 
 These route endpoints handle oprations related to comments, such as updating, deleting, managing comments related to any expense. 
 
@@ -43,9 +39,7 @@ These route endpoints handle oprations related to comments, such as updating, de
 * `DELETE /comments/:commentId` (delete an existing comment) [PROPER AUTH REQUIRED]
 
 ---
-## Payments
-
-### `/payments`
+## Payments `/payments`
 
 
 
