@@ -38,6 +38,13 @@
     * I can log out of my account and be redirected to a page displaying the landing page.
       * So that I can easily log out to keep my information secure.
 
+### Account Profile
+
+* As a logged in user, I want to see details of my profile.
+  * While on any page of the site:
+    * I can click on my profile picture.
+      * So that I can view the information that I have for ShareSage.
+
 
 ## Expenses
 
