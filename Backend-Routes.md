@@ -2,9 +2,14 @@
 
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
+
+## Users (login / logout)
+
 ---
 
-## `/expenses`
+## Expenses
+
+### `/expenses`
 
 #### AUTH REQUIRED permission: user must be logged in and associated to an expense
 #### PROPER AUTH REQUIRED permission: user must be logged in and is the owner of the current expense
@@ -21,8 +26,9 @@ This web app uses the following API routes to dynamically update the page to cre
 * `POST /expenses/:expenseId/comments` (post a comment to an existing expense) [AUTH REQUIRED]
 
 ---
+## Comments
 
-## `/comments`
+### `/comments`
 
 This route handles oprations related to comments, such as updating, deleting, managing comments related to any expense. 
 
