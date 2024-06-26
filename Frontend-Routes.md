@@ -31,8 +31,20 @@ This page displays the user dashboard. It displays main components to the web ap
 
 * `GET /dashboard`
 
+## Recent Activities 
+
+This page shows all activities related to the user, including expense updates, payment updates, etc. 
+
+* `GET /activities`
+
 ## `/expenses`
 
 This page displays components related to expenses. Users can create and manage expenses on this page.  
 
 ## Friends modal components
+
+## Sidebar
+
+* Friends list 
+* Social Media links 
+
