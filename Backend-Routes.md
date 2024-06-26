@@ -18,7 +18,7 @@ These route endpoints handle operations related to expenses (FULL CRUD). It also
 * `POST /expenses/:expenseId` (post a new expense) `AUTH REQUIRED`
 * `UPDATE /expenses/:expenseId` (update a new expense) `PROPER AUTH REQUIRED`
 * `DELETE /expenses/:expenseId` (delete an  existing expense) `PROPER AUTH REQUIRED`
-* Payments routes will be added later
+* Payments routes are listed below
 * `GET /expenses/:expenseId/payees` (get all payees associated with an expense) `AUTH REQUIRED`
 * `POST /expenses/:expenseId/payees` (add an user to an existing expense) `PROPER AUTH REQUIRED`
 > **_AUTH REQUIRED:_**  user must be logged in and associated to an expense
@@ -42,7 +42,7 @@ These route endpoints handle oprations related to comments, such as updating, de
 ## Payments
 
 > **_PROPER AUTH REQUIRED:_**  user must be logged in and is the owner of the current child_expense 
-* `GET /expenses/:id/payments (get all payments) `AUTH REQUIRED`
-* `GET /payments/current (get all your payments) `AUTH REQUIRED`
+* `GET /expenses/:id/payments` (get all payments) `AUTH REQUIRED`
+* `GET /payments/current` (get all your payments) `AUTH REQUIRED`
 * `POST /expenses/:id/payments` (post a new expense) `AUTH REQUIRED`
 
