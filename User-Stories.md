@@ -35,40 +35,95 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to a page displaying the landing page.
       * So that I can easily log out to keep my information secure.
 
-## FauxTweets
 
-### Create FauxTweets
+## Expenses
 
-* As a logged in user, I want to be able to post new FauxTweets.
-  * When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
+### Manage Expenses
+* As a logged in user, I want to see all my expenses.
+  * While I'm on the `/expenses` page:
+    * I can see a list of expenses assigned to me.
+      * So that I can manage what I paid and what I owe my friends.
 
-### Viewing FauxTweets
+### Create Expenses
+* As a logged in user, I want a button to post a new expense.
+  * While I'm on the `/expenses` page:
+    * I can create an expense and split it with other users.
+      * So that I can share the bill with my friends.
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
-  * When I'm on the `/fauxtweets` page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
+### Update Expenses
+* As a logged in user, I want to be able to update an expense I created.
+  * While I'm on the `/expenses`, `/expenses/:id` page:
+    * I can click "edit expense" to make a change to an expense I posted.
+      * So that when I made a mistake, I can change it accordingly.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+### Delete Expenses
+* As a logged in user, I want to be able to delete my expense by clicking a Delete button associated with my expense.
+  * While I'm on the `/expenses`, `/expenses/:id` page:
+    * I can click "delete expense" to make a permanently delete an expense I posted.
+      * So that if my friends repaid me in some other way, I can forgive the debt.
 
-### Updating FauxTweets
+## Comments
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+###  View Comments
+* As a logged in user, I want to see all comments on expenses I'm part of.
+  * While I'm on the `/expenses/:id` page:
+    * I can see a list of comments regarding the expense.
+      * So that I can see if anyone has something to say about the expense.
 
-### Deleting FauxTweets
+###  Create Comments
+* As a logged in user, I want to post a comment on expenses I'm part of.
+  * While I'm on the `/expenses/:id` page:
+    * I can write and submit a comment.
+      * So that I can let my friends know when I can pay the expense.
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+###  Update Comments
+* As a logged in user, I want to update my comment on an expense.
+  * While I'm on the `/expenses/:id` page:
+    * I can click on "edit" to make changes to my comment that I posted.
+      * So that I can fix any errors I made in my comment.
+
+### Delete Comments
+* As a logged in user, I want to delete my comment on an expense.
+  * While I'm on the `/expenses/:id` page:
+    * I can click on "delete" to permanently delete my comment that I posted.
+      * So that when my comment is not relevant anymore, I can remove it.
+
+## Payments
+
+### View Payments
+* As a logged in user, I want to see all prior and pending payments.
+  * While I'm on the `/expenses` or `/dashboard` page:
+    * I can see a list of payments that are paid and pending.
+      * So that I can see if there are outstanding costs that I owe my friends or my friends owe me.
+
+### Settle Payments
+* As a logged in user, I want be able to make a payment.
+  * While I'm on the `/expenses`, `/dashboard`, `/expenses/:id` page:
+    * I can click on a "settle up" button to make a payment.
+      * So that I can pay my friends what they are owed.
+
+
+## Friends
+
+### View All Friends
+* As a logged in user, I want be able to see all my friends.
+  * While I'm anywhere on the website:
+    * I can see a list of friends.
+      * So that I can see all my friends who are using the app.
+    * I can click on view more below that list:
+      * So that I can see more friends if the list is too long.
+
+### Add Friends
+* As a logged in user, I want be able to add friends.
+  * While I'm anywhere on the website:
+    * I can click on a "plus" button to add my friends.
+      * So that I can add friends to share my expenses with.
+
+### Remove Friends
+* As a logged in user, I want be able to remove friends.
+  * While I'm on `/friends/:userId`:
+    * I can click on a remove friend" button to remove my friends.
+      * So when a person is out of my life, I don't have to see them on the app.
