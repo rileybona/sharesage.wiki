@@ -50,7 +50,7 @@
 
 ### Manage Expenses
 * As a logged in user, I want to see all my expenses.
-  * While I'm on the `/expenses` page:
+  * While I'm on the `/expenses` and `/activities` page:
     * I can see a list of expenses assigned to me.
       * So that I can manage what I paid and what I owe my friends.
 
@@ -102,16 +102,15 @@
 
 ### View Payments
 * As a logged in user, I want to see all prior and pending payments.
-  * While I'm on the `/expenses` or `/dashboard` page:
-    * I can see a list of payments that are paid and pending.
+  * While I'm on the `/expenses`, `/activities`, or `/dashboard` page:
+    * I can see a list of payments that are paid and pending and a net difference of what is owed to me.
       * So that I can see if there are outstanding costs that I owe my friends or my friends owe me.
 
 ### Settle Payments
 * As a logged in user, I want be able to make a payment.
-  * While I'm on the `/expenses`, `/dashboard`, `/expenses/:id` page:
+  * While I'm on the `/expenses`, `/expenses/:id` page:
     * I can click on a "settle up" button to make a payment.
       * So that I can pay my friends what they are owed.
-
 
 ## Friends
 
@@ -125,9 +124,9 @@
 
 ### Add Friends
 * As a logged in user, I want be able to add friends.
-  * While I'm anywhere on the website:
-    * I can click on a "plus" button to add my friends.
-      * So that I can add friends to share my expenses with.
+  * While I'm adding an expense:
+    * MY friends are automatically added to my friend's list.
+      * So that I can add friends to share my expenses with in the future.
 
 ### Remove Friends
 * As a logged in user, I want be able to remove friends.
