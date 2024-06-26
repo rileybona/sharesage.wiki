@@ -22,6 +22,7 @@ This web app uses the following API routes to dynamically update the page to cre
 * `GET /expenses/:expenseId/payees` (get all payees associated with an expense) [AUTH REQUIRED]
 * `POST /expenses/:expenseId/payees` (add an user to an existing expense) [PROPER AUTH REQUIRED]
 > **_AUTH REQUIRED:_** : user must be logged in and associated to an expense
+
 > **_PROPER AUTH REQUIRED:_** : user must be logged in and is the owner of queried comment 
 * `GET /expenses/:expenseId/comments` (get all/filtered comments to an existing expense) [AUTH REQUIRED]
 * `POST /expenses/:expenseId/comments` (post a comment to an existing expense) [AUTH REQUIRED]
@@ -34,6 +35,7 @@ This web app uses the following API routes to dynamically update the page to cre
 This route handles oprations related to comments, such as updating, deleting, managing comments related to any expense. 
 
 > **_AUTH REQUIRED:_** : user must be logged in and associated to an expense
+
 > **_PROPER AUTH REQUIRED:_** : user must be logged in and is the owner of queried comment 
 * `UPDATE /comments/:commentId` (update an existing comment) [PROPER AUTH REQUIRED]
 * `DELETE /comments/:commentId` (delete an existing comment) [PROPER AUTH REQUIRED]
