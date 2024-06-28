@@ -54,6 +54,7 @@ These route endpoints handle oprations related to comments, such as updating, de
 * `GET /payments/current` (get all your payments) `AUTH REQUIRED`
 * `POST /expenses/:id/payments` (post a new expense) `AUTH REQUIRED`
 
+## Features coming soon
 ---
 ## Friends 
 * `POST /friends` (this route adds friends when creating an expense) `AUTH REQUIRED`
