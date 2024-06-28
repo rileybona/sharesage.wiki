@@ -7,7 +7,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ---
 
-## Expenses
+## Root Expenses
 
 These route endpoints handle operations related to expenses (FULL CRUD). It also handles other operations that are related to specific expense ids, such as adding, updating, payees and comments.
 
