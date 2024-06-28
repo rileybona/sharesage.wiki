@@ -36,6 +36,7 @@ These route endpoints handle oprations related to comments, such as updating, de
 
 > **_PROPER AUTH REQUIRED:_**  user must be logged in and is the owner of queried comment
 * `GET /expenses/:expenseId/comments` (view comments associated with an expense) `PROPER AUTH REQUIRED`
+* `POST /expenses/:expenseId/comments` (post a new comment to an expense)  `PROPER AUTH REQUIRED`
 * `UPDATE /comments/:commentId` (update an existing comment) `PROPER AUTH REQUIRED`
 * `DELETE /comments/:commentId` (delete an existing comment) `PROPER AUTH REQUIRED`
 
