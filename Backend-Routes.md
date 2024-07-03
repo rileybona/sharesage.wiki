@@ -29,10 +29,11 @@ These routes handle operations related to child expenses.
 * `GET /expenses/:expenseId/payees` (get all payees associated with an expense) `AUTH REQUIRED`
 * `POST /expenses/:expenseId/payees` (add an user to an existing expense) `PROPER AUTH REQUIRED`
 #### BONUS
+> **_AUTH REQUIRED:_**  user must be logged in and associated to an expense
 * `UPDATE /expenses/:expenseId/payees` (add an user to an existing expense) `PROPER AUTH REQUIRED`
 > This route adds a user to an existing expense and updates all related child_expenses of other users
 * `DELETE /expenses/:expenseId/payees/:payeeId` (add an user to an existing expense) `PROPER AUTH REQUIRED`
-> **_AUTH REQUIRED:_**  user must be logged in and associated to an expense
+
 
 ---
 ## Comments
