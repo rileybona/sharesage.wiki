@@ -1,45 +1,28 @@
 # User-facing routes
 ---
-## `/login`
-
-### Log in page
-
-This page displays a log in form
-
-* `GET /login`
-* `POST /login`
----
-## `/signup`
-
-### Sign up page
-
-This page displays a signup form.
-
-* `GET /signup`
-* `POST /signup`
----
 ## `/`
 
-### Landing Page
+### Landing page (Unauthenticated user)
 
-This page displays the landing page, containing links to sign-in and sign-up. 
+This page displays a landing page that contains the login form. 
 
 * `GET /`
----
-## `/dashboard`
+* `POST /`
+
+### Dashboard (Authenticated user) Feature coming soon
 
 ### User Dashboard 
 
 This page displays the user dashboard. It displays main components to the web application. 
 > Users should be automatically directed here if they are logged in. 
 
-* `GET /dashboard`
+* `GET /`
 ---
 ## Recent Activities 
 
-This page shows all activities related to the user, including expense updates, payment updates, etc. 
+This page shows all recent payment updates for the user. 
 
-* `GET /activities`
+* `GET /recentActivities`
 ---
 ## Expenses
 
@@ -66,7 +49,11 @@ This page displays several information categories in one page: profile settings 
 
 * Account Management Modal 
 ---
-### Friends modal components
+### Create expense modal
+* Create child expense 
+### Update expense modal
+* Create child expense 
+* Update root expense information
 ---
 ### Sidebar
 
