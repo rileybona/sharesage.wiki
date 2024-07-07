@@ -18,6 +18,8 @@ This page displays the user dashboard. It displays main components to the web ap
 ---
 ## Recent Activities 
 
+### `/recentActivities`
+
 This page shows all recent payment updates for the user. 
 
 * `GET /recentActivities`
