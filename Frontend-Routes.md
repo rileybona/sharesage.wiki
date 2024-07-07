@@ -41,6 +41,7 @@ This page displays components for expense details. Users can update and manage s
 
 * `GET /expenses/:expenseId`
 * `UPDATE /expenses/:expenseId` (Modal component)
+* Comment Components and Modals (Full CRUD)
 ---
 ## Account Management
 
