@@ -9,9 +9,7 @@ This page displays a landing page that contains the login form.
 * `GET /`
 * `POST /`
 
-### Dashboard (Authenticated user) Feature coming soon
-
-### User Dashboard 
+### User Dashboard (Authenticated user) Feature coming soon
 
 This page displays the user dashboard. It displays main components to the web application. 
 > Users should be automatically directed here if they are logged in. 
