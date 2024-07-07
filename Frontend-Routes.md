@@ -31,8 +31,16 @@ This page shows all recent payment updates for the user.
 This page displays components related to expenses. Users can create and manage expenses on this page.  
 
 * `GET /expenses`
+* `POST /expenses` (Modal component)
+---
+## Expenses Details
+
+### `/expenses/:expenseId`
+
+This page displays components for expense details. Users can update and manage specific expenses on this page.  
+
 * `GET /expenses/:expenseId`
-* `POST /expenses/:expenseId`
+* `UPDATE /expenses/:expenseId` (Modal component)
 ---
 ## Account Management
 
